@@ -1,6 +1,8 @@
-# Bliss Enterprise Financial Analysis Report Dashboard
+# Bliss Enterprise — Financial Analysis Report Dashboard
 
 A Power BI practice report built using sample data to explore sales, profit, profit margin, discounts, and units sold for a fictional business, Bliss Enterprise.
+
+![Bliss Enterprise Dashboard Preview](your-screenshot.png)
 
 ## Scope & Context
 - **Type:** Hands-on Power BI practice dashboard
@@ -16,6 +18,7 @@ A Power BI practice report built using sample data to explore sales, profit, pro
 
 ## Files in This Repo
 - `Financial Analysis Report Power Bi practice.pbix` — Power BI Desktop practice file
+- `your-screenshot.png` — Dashboard screenshot
 - `README.md` — Project documentation
 
 ## How to Open
