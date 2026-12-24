@@ -1,4 +1,4 @@
-# Bliss Enterprise — Financial Analysis Report Dashboard
+# Bliss Enterprise Financial Analysis Report Dashboard
 
 A Power BI practice report built using sample data to explore sales, profit, profit margin, discounts, and units sold for a fictional business, Bliss Enterprise.
 
