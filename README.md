@@ -1,32 +1,59 @@
-# Bliss Enterprise — Financial Analysis Report Dashboard
+# Bliss Enterprise — Financial Analysis Dashboard
 
-A Power BI practice report built using sample data to explore sales, profit, profit margin, discounts, and units sold for a fictional business, Bliss Enterprise.
+An interactive Power BI practice project analysing the sales and profitability performance of a fictional business, Bliss Enterprise. The dashboard uses sample data to explore key financial and operational indicators and practise data modelling, DAX measures, filtering and KPI presentation.
+
+## Dashboard Preview
 
 ![Bliss Enterprise Financial Analysis Dashboard](Bliss%20Enterprise%20Financial%20Analysis.png)
 
-## Scope & Context
-- **Type:** Hands-on Power BI practice dashboard
-- **Data:** Sample/built-in Power BI practice dataset (fictional business)
-- **Focus:** Practicing data modeling, DAX measures, slicers, and financial KPI layouts
+## Project Overview
 
-## Metrics Explored
-- Total Sales
-- Total Profit
-- Profit Margin (%)
+| Item | Description |
+|---|---|
+| Tool | Microsoft Power BI Desktop |
+| Business | Bliss Enterprise (fictional) |
+| Data | Sample practice dataset |
+| Project type | Financial analysis and dashboard development |
+
+## Analysis Focus
+
+The report explores the following measures:
+
+- Total sales
+- Total profit
+- Profit margin
 - Discounts
-- Units Sold
+- Units sold
 
-## Files in This Repo
-- `Financial Analysis Report Power Bi practice.pbix` — Power BI Desktop practice file
-- `your-screenshot.png` — Dashboard screenshot
-- `README.md` — Project documentation
+Interactive visuals, slicers and filters allow users to explore the sample results.
 
-## How to Open
+## Skills Practised
+
+- Building an interactive Power BI report
+- Creating and presenting financial KPIs
+- Working with DAX measures
+- Applying data modelling concepts
+- Using slicers and filters to explore business performance
+
+## Repository Contents
+
+- `Financial Analysis Report Power Bi practice.pbix (1)` — Power BI Desktop report file.
+- `Bliss Enterprise Financial Analysis.png` — Dashboard preview image.
+- `README.md` — Project documentation.
+
+## How to View the Report
+
 1. Download the `.pbix` file from this repository.
-2. Open it in **Microsoft Power BI Desktop** (free).
-3. Use the interactive visuals, slicers, and filters to explore the sample data.
+2. Open it using [Microsoft Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop).
+3. Explore the report pages, visuals, slicers and filters.
+
+## Project Context
+
+This is a hands-on practice project built with sample data for a fictional business. It is intended to demonstrate Power BI reporting and financial analysis skills; it does not represent the financial performance of a real company.
 
 ## Author
+
 **Brian Banda**  
-Economist | Credit Risk & Data Analytics  
+Economist | Credit Risk & Data Analytics
+
 [LinkedIn](https://linkedin.com/in/brian-banda-296233128)
