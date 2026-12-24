@@ -2,7 +2,7 @@
 
 A Power BI practice report built using sample data to explore sales, profit, profit margin, discounts, and units sold for a fictional business, Bliss Enterprise.
 
-![Bliss Enterprise Dashboard Preview](your-screenshot.png)
+![Bliss Enterprise Financial Analysis Dashboard](dashboard-preview.png)
 
 ## Scope & Context
 - **Type:** Hands-on Power BI practice dashboard
