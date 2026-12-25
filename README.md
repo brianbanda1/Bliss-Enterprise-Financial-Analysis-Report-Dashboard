@@ -1,6 +1,6 @@
 # Bliss Enterprise — Financial Analysis Dashboard
 
-An interactive Power BI practice project analysing the sales and profitability performance of a fictional business, Bliss Enterprise. The dashboard uses sample data to explore key financial and operational indicators and practise data modelling, DAX measures, filtering and KPI presentation.
+An interactive Power BI practice project exploring the sales and profitability performance of a fictional business, Bliss Enterprise. The report uses sample data to practise financial analysis, data modelling, DAX measures and interactive KPI reporting.
 
 ## Dashboard Preview
 
@@ -17,8 +17,7 @@ An interactive Power BI practice project analysing the sales and profitability p
 
 ## Analysis Focus
 
-The report explores the following measures:
-
+The dashboard explores:
 - Total sales
 - Total profit
 - Profit margin
@@ -29,27 +28,27 @@ Interactive visuals, slicers and filters allow users to explore the sample resul
 
 ## Skills Practised
 
-- Building an interactive Power BI report
-- Creating and presenting financial KPIs
-- Working with DAX measures
+- Developing an interactive Power BI report
+- Presenting financial key performance indicators (KPIs)
+- Creating and using DAX measures
 - Applying data modelling concepts
-- Using slicers and filters to explore business performance
+- Exploring business performance using slicers and filters
 
 ## Repository Contents
 
-- `Financial Analysis Report Power Bi practice.pbix (1)` — Power BI Desktop report file.
+- `Bliss_Enterprise_Financial_Analysis.pbix` — Power BI Desktop report file.
 - `Bliss Enterprise Financial Analysis.png` — Dashboard preview image.
 - `README.md` — Project documentation.
 
 ## How to View the Report
 
-1. Download the `.pbix` file from this repository.
-2. Open it using [Microsoft Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop).
+1. Download `Bliss_Enterprise_Financial_Analysis.pbix` from this repository.
+2. Open the file in [Microsoft Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop).
 3. Explore the report pages, visuals, slicers and filters.
 
-## Project Context
+## Project Context and Limitations
 
-This is a hands-on practice project built with sample data for a fictional business. It is intended to demonstrate Power BI reporting and financial analysis skills; it does not represent the financial performance of a real company.
+This is a hands-on practice project built with sample data for a fictional business. It demonstrates Power BI reporting and financial analysis techniques; it does not represent the financial performance of a real company. The findings should therefore be interpreted as practice analysis, not as actual business results.
 
 ## Author
 
